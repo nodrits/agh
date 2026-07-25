@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { Inter, Playfair_Display } from 'next/font/google'
 import './globals.css'
+import Navigation from '@/components/Navigation'
+import Footer from '@/components/Footer'
+import ChatbotWidget from '@/components/ChatbotWidget'
 
 const inter = Inter({ 
   subsets: ['latin'],
@@ -79,7 +82,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
       <body className={inter.className}>
+        <Navigation />
         {children}
+        <Footer />
+        <ChatbotWidget />
       </body>
     </html>
   )

@@ -1,6 +1,4 @@
 import { Metadata } from 'next'
-import Navigation from '@/components/Navigation'
-import Footer from '@/components/Footer'
 import Hero from '@/components/sections/Hero'
 import AnnouncementBar from '@/components/sections/AnnouncementBar'
 import WhyChooseUs from '@/components/sections/WhyChooseUs'
@@ -26,7 +24,6 @@ export default function Home() {
   return (
     <main className="min-h-screen">
       <AnnouncementBar />
-      <Navigation />
       <Hero />
       <WhyChooseUs />
       <HostelIntroduction />
@@ -41,7 +38,6 @@ export default function Home() {
       <FAQ />
       <Location />
       <FinalCTA />
-      <Footer />
     </main>
   )
 }
